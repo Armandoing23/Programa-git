@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="es" class="theme-dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Julián Aguilar | Desarrollador Full Stack, Ciberseguridad e IA | Medellín, Colombia" />
+  <meta name="theme-color" content="#05060f" />
+  <meta name="keywords" content="Full Stack Developer, Ciberseguridad, Inteligencia Artificial, Desarrollo Web, Power BI, SQL Server, .NET, Python, Medellín, Colombia" />
+  <meta name="author" content="Julián Armando Aguilar Mena" />
+  <meta property="og:title" content="Julián Aguilar // Software, Ciberseguridad & IA" />
+  <meta property="og:description" content="Desarrollador Full Stack, Especialista en Ciberseguridad e Ingeniero de IA. Construyo aplicaciones web escalables, dashboards analíticos y arquitecturas cloud seguras." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Julián Aguilar // Software, Ciberseguridad & IA" />
+  <meta name="twitter:description" content="Desarrollador Full Stack, Especialista en Ciberseguridad e Ingeniero de IA." />
+  <title>Julián Aguilar // Software, Ciberseguridad &amp; IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-p10yZr6FSlKpYNfYE7Z4eJUxN7KFQ5k2a8HJg8fJ/8cBz1c5q2nZJn8kN3E6M8yJ7e2d5J6a4b0c9e8f7a6b5c4d3e2f1" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+</head>
+<body>
+  <a href="#inicio" class="skip-link">Saltar al contenido principal</a>
+  
+  <div id="loader" role="status" aria-label="Cargando portafolio">
+    <div class="loader-inner">
+      <div class="spinner" aria-hidden="true"></div>
+      <div class="loader-text" aria-live="polite">INICIALIZANDO UNIVERSO...</div>
+      <div class="loader-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Progreso de carga"><div class="loader-bar"></div></div>
+    </div>
+  </div>
+
+  <!-- Canvas universo de fondo (decorativo, aria-hidden) -->
+  <canvas id="universe-canvas" class="universe-canvas" aria-hidden="true"></canvas>
+
+  <!-- Overlay de cursores colaborativos (dibujo de secciones) -->
+  <div id="build-cursors" class="build-cursors" aria-hidden="true"></div>
+
+  <!-- Cursor 3D interactivo -->
+  <div class="cursor-3d" aria-hidden="true">
+    <div class="cursor-shadow"></div>
+    <div class="cursor-glow"></div>
+    <div class="cursor-ring"></div>
+    <div class="cursor-core"></div>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <div class="sys-topbar" role="status" aria-live="polite">
+    <div class="sys-left">
+      <span class="pulse-dot" aria-hidden="true"></span>
+      <span class="sys-status">SYS // ONLINE</span>
+      <span class="divider" aria-hidden="true">|</span>
+      <span class="sys-boot">SEC_00 // BOOT_SEQUENCE</span>
+    </div>
+    <div class="sys-right">
+      <span id="sys-clock" aria-live="off">00:00:00</span>
+      <span class="sys-location">MEDELLÍN, CO</span>
+    </div>
+  </div>
+
+  <header class="navbar" role="banner">
+    <a href="#inicio" class="logo" aria-label="Julián Aguilar - Inicio">
+      <span class="logo-mark" aria-hidden="true">JA</span>
+      <span>JULIÁN<span class="accent">.DEV</span></span>
+      <small>// CYBER &amp; FULL STACK</small>
+    </a>
+    <nav role="navigation" aria-label="Navegación principal">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio"><span aria-hidden="true">00</span> Inicio</a></li>
+        <li><a href="#sobre-mi"><span aria-hidden="true">01</span> Sobre Mí</a></li>
+        <li><a href="#servicios"><span aria-hidden="true">02</span> Servicios</a></li>
+        <li><a href="#proyectos"><span aria-hidden="true">03</span> Proyectos</a></li>
+        <li><a href="#habilidades"><span aria-hidden="true">04</span> Stack</a></li>
+        <li><a href="#contacto"><span aria-hidden="true">05</span> Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a href="https://github.com/Armandoing23" target="_blank" rel="noopener" class="btn-chip social-link" aria-label="GitHub de Julián Aguilar">GitHub ↗</a>
+      <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="btn-chip social-link" aria-label="LinkedIn de Julián Aguilar">LinkedIn ↗</a>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema claro/oscuro"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-links"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+    </div>
+  </header>
+
+  <!-- 00 // HERO -->
+  <section id="inicio" class="section hero" data-build="hero">
+    <div class="section-skeleton" aria-hidden="true">
+      <div class="sk-line sk-wide"></div>
+      <div class="sk-line sk-title"></div>
+      <div class="sk-line sk-desc"></div>
+      <div class="sk-grid sk-badges"></div>
+      <div class="sk-grid sk-cta"></div>
+    </div>
+    
+    <!-- Floating particles decoration -->
+    <div class="hero-particles" aria-hidden="true"></div>
+    
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hud-tag">⚡ SYSTEM_ONLINE // DISPONIBLE PARA PROYECTOS</div>
+        <h1>
+          <span class="split-line">IMPULSA TU</span>
+          <span class="split-line">NEGOCIO CON</span>
+          <span class="split-line gradient-text">SOFTWARE &amp; SEGURIDAD.</span>
+        </h1>
+        <p class="hero-desc" id="typing-text">
+          Desarrollador Full Stack, Especialista en Ciberseguridad e Ingeniero de IA. Construyo aplicaciones web escalables, dashboards analíticos y arquitecturas cloud seguras orientadas a resultados reales.
+        </p>
+
+        <div class="trust-badges">
+          <div class="t-badge">
+            <small>CERTIFICACIÓN</small>
+            <strong>Google Cybersecurity &amp; SC-900</strong>
+          </div>
+          <div class="t-badge">
+            <small>EXPERIENCIA CLOUD</small>
+            <strong>Gobernanza M365 &amp; Purview</strong>
+          </div>
+          <div class="t-badge">
+            <small>DISPONIBILIDAD</small>
+            <strong>Proyectos &amp; Consultoría</strong>
+          </div>
+        </div>
+
+        <div class="hero-cta">
+          <a href="https://wa.me/573000000000" target="_blank" rel="noopener" class="btn primary whatsapp-btn">
+            <i class="fa-brands fa-whatsapp"></i> Hablemos por WhatsApp ↗
+          </a>
+          <a href="#proyectos" class="btn secondary">Ver Proyectos Reales</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="stat-num">04+</span>
+            <span class="stat-label">Certificaciones</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-num">07+</span>
+            <span class="stat-label">Sistemas</span>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Seguridad</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hud-terminal">
+        <div class="terminal-header">
+          <span>CORE_DIAGNOSTICS // V2.6</span>
+          <span class="status-ok">● OPTIMAL</span>
+        </div>
+        <div class="terminal-body">
+          <div class="radar-box">
+            <div class="radar-circle c1"></div>
+            <div class="radar-circle c2"></div>
+            <div class="radar-sweep"></div>
+            <div class="radar-core">DEV // SEC</div>
+          </div>
+          <div class="terminal-logs" id="terminal-logs">
+            <p>&gt; Inicializando módulos de arquitectura web...</p>
+            <p>&gt; Verificando políticas de seguridad &amp; DLP... [OK]</p>
+            <p>&gt; Conectando motores SQL &amp; Power BI... [OK]</p>
+            <p>&gt; Estado: Listo para despliegue en producción.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 // SOBRE MÍ -->
+  <section id="sobre-mi" class="section" data-build="about">
+    <div class="section-skeleton" aria-hidden="true">
+      <div class="sk-line sk-title"></div>
+      <div class="sk-line sk-wide"></div>
+      <div class="sk-grid sk-metrics"></div>
+    </div>
+    <div class="section-header">
+      <span class="sec-code">01 // SOBRE MÍ &amp; ENFOQUE PROFESIONAL</span>
+      <h2>Ingeniería Orientada a Resultados y Seguridad</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="about-grid">
+      <div class="hud-card about-card">
+        <span class="card-code">[PERFIL_PROFESIONAL // BIO]</span>
+        <h3>Desarrollo Full Stack, Datos &amp; Ciberseguridad</h3>
+        <p>
+          Combino el desarrollo de software moderno (Web, .NET, Python y bases de datos relacionales) con estándares corporativos de seguridad en la nube, gobierno de datos y analítica avanzada.
+        </p>
+        <p>
+          Mi enfoque es crear sistemas rápidos, limpios y protegidos desde el diseño, ayudando a empresas y emprendedores a digitalizar sus operaciones sin fricción.
+        </p>
+        <div class="info-list">
+          <div><span>UBICACIÓN:</span> Medellín, Colombia (Remoto Global)</div>
+          <div><span>FORMACIÓN:</span> Análisis y Desarrollo de Software (ADSO)</div>
+          <div><span>ESPECIALIDAD:</span> Ciberseguridad, Cloud &amp; Web Full Stack</div>
+        </div>
+        <div class="social-links-row">
+          <a href="https://github.com/Armandoing23" target="_blank" rel="noopener" class="social-icon"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="social-icon"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="metric-card hover-lift">
+          <div class="metric-icon"><i class="fa-solid fa-certificate"></i></div>
+          <span class="metric-num">04+</span>
+          <h4>Certificaciones Tech</h4>
+          <p>Google Cybersecurity, Microsoft SC-900, MS-900 y Desarrollo de Software.</p>
+        </div>
+        <div class="metric-card hover-lift">
+          <div class="metric-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <span class="metric-num">07+</span>
+          <h4>Sistemas Desarrollados</h4>
+          <p>Aplicaciones web, sistemas de gestión, dashboards BI y soluciones desktop.</p>
+        </div>
+        <div class="metric-card hover-lift">
+          <div class="metric-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <span class="metric-num">100%</span>
+          <h4>Seguridad por Diseño</h4>
+          <p>Control de accesos, integridad de datos y buenas prácticas en producción.</p>
+        </div>
+        <div class="metric-card hover-lift">
+          <div class="metric-icon"><i class="fa-solid fa-bolt"></i></div>
+          <span class="metric-num">24/7</span>
+          <h4>Arquitectura Escalable</h4>
+          <p>Despliegues modernos preparados para crecer junto con la operación.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 // SERVICIOS -->
+  <section id="servicios" class="section" data-build="services">
+    <div class="section-skeleton" aria-hidden="true">
+      <div class="sk-line sk-title"></div>
+      <div class="sk-grid sk-cards"></div>
+    </div>
+    <div class="section-header">
+      <span class="sec-code">02 // SOLUCIONES &amp; CAPACIDADES</span>
+      <h2>Qué Puedo Construir Para Tu Negocio</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="services-grid">
+      <div class="hud-card service-card hover-lift">
+        <span class="card-num">01</span>
+        <h3>Desarrollo Web Full Stack</h3>
+        <p>Aplicaciones web modernas, landing pages de alta conversión y paneles administrativos a medida.</p>
+        <ul class="tech-list">
+          <li>→ Interfaces responsivas (HTML5, CSS3, JS, React)</li>
+          <li>→ Backend robusto en C# (.NET) y Python</li>
+          <li>→ Optimización de velocidad y SEO técnico</li>
+        </ul>
+      </div>
+
+      <div class="hud-card service-card hover-lift">
+        <span class="card-num">02</span>
+        <h3>Bases de Datos &amp; Analítica BI</h3>
+        <p>Estructuración de datos empresariales y tableros interactivos para tomar decisiones estratégicas.</p>
+        <ul class="tech-list">
+          <li>→ Modelado SQL Server, MySQL y MariaDB</li>
+          <li>→ Dashboards ejecutivos en Power BI</li>
+          <li>→ Limpieza, ETL y automatización de reportes</li>
+        </ul>
+      </div>
+
+      <div class="hud-card service-card hover-lift">
+        <span class="card-num">03</span>
+        <h3>Ciberseguridad &amp; Gobierno Cloud</h3>
+        <p>Protección de información corporativa, auditoría de accesos y cumplimiento normativo en la nube.</p>
+        <ul class="tech-list">
+          <li>→ Auditoría en Microsoft Entra ID, M365 y Purview</li>
+          <li>→ Políticas DLP y retención de datos</li>
+          <li>→ Endurecimiento y diagnóstico de sistemas</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="phases-bar">
+      <div class="phase"><span>FASE 01</span><strong>Diagnóstico</strong></div>
+      <div class="phase"><span>FASE 02</span><strong>Diseño UI/UX</strong></div>
+      <div class="phase"><span>FASE 03</span><strong>Desarrollo &amp; Seguridad</strong></div>
+      <div class="phase"><span>FASE 04</span><strong>Despliegue Cloud</strong></div>
+    </div>
+  </section>
+
+  <!-- 03 // PROYECTOS -->
+  <section id="proyectos" class="section" data-build="projects">
+    <div class="section-skeleton" aria-hidden="true">
+      <div class="sk-line sk-title"></div>
+      <div class="sk-grid sk-projects"></div>
+    </div>
+    <div class="section-header">
+      <span class="sec-code">03 // PORTAFOLIO DE CASOS REALES</span>
+      <h2>Proyectos &amp; Sistemas Desarrollados</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">TODOS</button>
+      <button class="filter-btn" data-filter="web">WEB &amp; SISTEMAS</button>
+      <button class="filter-btn" data-filter="data">DATA &amp; POWER BI</button>
+      <button class="filter-btn" data-filter="security">SEGURIDAD &amp; IA</button>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-card hover-lift" data-category="web">
+        <div class="p-image">
+          <div class="p-img-placeholder"><i class="fa-solid fa-code"></i></div>
+          <span class="p-overlay">Ver Detalles</span>
+        </div>
+        <div class="p-top">
+          <span class="p-code">[CASE // GYMSENA]</span>
+          <span class="p-badge">FULL STACK</span>
+        </div>
+        <h3>GymSena — Sistema de Reservas &amp; IMC</h3>
+        <p>Plataforma web para gestión de cupos de entrenamiento con control de aforo, cálculo histórico de IMC y panel administrativo.</p>
+        <div class="p-tags">
+          <span>HTML5/CSS3</span><span>JavaScript</span><span>SQL</span>
+        </div>
+        <div class="p-actions">
+          <a href="https://github.com/Armandoing23" target="_blank" rel="noopener">Código en GitHub ↗</a>
+          <a href="#contacto" class="quote-link" data-project="Sistema Web de Reservas">Cotizar Similar →</a>
+        </div>
+      </article>
+
+      <article class="project-card hover-lift" data-category="data">
+        <div class="p-image">
+          <div class="p-img-placeholder"><i class="fa-solid fa-chart-pie"></i></div>
+          <span class="p-overlay">Ver Detalles</span>
+        </div>
+        <div class="p-top">
+          <span class="p-code">[CASE // BI-ANALYTICS]</span>
+          <span class="p-badge">BUSINESS INTELLIGENCE</span>
+        </div>
+        <h3>Dashboards Analíticos &amp; Esquema Estrella</h3>
+        <p>Modelado dimensional en SQL Server y tableros interactivos en Power BI para análisis estadístico de indicadores públicos y operativos.</p>
+        <div class="p-tags">
+          <span>Power BI</span><span>SQL Server</span><span>DAX</span>
+        </div>
+        <div class="p-actions">
+          <a href="https://github.com/Armandoing23" target="_blank" rel="noopener">Ver Repositorio ↗</a>
+          <a href="#contacto" class="quote-link" data-project="Dashboard en Power BI">Cotizar Similar →</a>
+        </div>
+      </article>
+
+      <article class="project-card hover-lift" data-category="security">
+        <div class="p-image">
+          <div class="p-img-placeholder"><i class="fa-solid fa-lock"></i></div>
+          <span class="p-overlay">Ver Detalles</span>
+        </div>
+        <div class="p-top">
+          <span class="p-code">[CASE // CLOUD-GOV]</span>
+          <span class="p-badge">CYBERSECURITY</span>
+        </div>
+        <h3>Auditoría &amp; Gobernanza Microsoft 365</h3>
+        <p>Inventario de políticas de prevención de pérdida de datos (DLP), retención y control de identidades en entornos empresariales.</p>
+        <div class="p-tags">
+          <span>Microsoft Purview</span><span>Entra ID</span><span>Compliance</span>
+        </div>
+        <div class="p-actions">
+          <a href="#contacto" class="quote-link" data-project="Consultoría Cloud y Seguridad">Solicitar Info →</a>
+        </div>
+      </article>
+
+      <article class="project-card hover-lift" data-category="web">
+        <div class="p-image">
+          <div class="p-img-placeholder"><i class="fa-solid fa-hospital"></i></div>
+          <span class="p-overlay">Ver Detalles</span>
+        </div>
+        <div class="p-top">
+          <span class="p-code">[CASE // HEALTHSYNC]</span>
+          <span class="p-badge">.NET &amp; SQL</span>
+        </div>
+        <h3>HealthSync &amp; Gestión Bibliotecaria</h3>
+        <p>Sistemas de gestión administrativa desarrollados en C# (.NET / ASP.NET Core MVC) con arquitectura limpia y persistencia en SQL Server.</p>
+        <div class="p-tags">
+          <span>C#</span><span>ASP.NET Core</span><span>SQL Server</span>
+        </div>
+        <div class="p-actions">
+          <a href="https://github.com/Armandoing23" target="_blank" rel="noopener">Código en GitHub ↗</a>
+          <a href="#contacto" class="quote-link" data-project="Sistema Administrativo a Medida">Cotizar Similar →</a>
+        </div>
+      </article>
+
+      <article class="project-card hover-lift" data-category="security">
+        <div class="p-image">
+          <div class="p-img-placeholder"><i class="fa-solid fa-robot"></i></div>
+          <span class="p-overlay">Ver Detalles</span>
+        </div>
+        <div class="p-top">
+          <span class="p-code">[CASE // ML-MODELS]</span>
+          <span class="p-badge">MACHINE LEARNING</span>
+        </div>
+        <h3>Modelos Predictivos &amp; Regresión en Python</h3>
+        <p>Implementación desde cero de algoritmos de descenso de gradiente, funciones de costo y análisis predictivo de datos en Python.</p>
+        <div class="p-tags">
+          <span>Python</span><span>Machine Learning</span><span>Data Science</span>
+        </div>
+        <div class="p-actions">
+          <a href="https://github.com/Armandoing23" target="_blank" rel="noopener">Código en GitHub ↗</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 04 // HABILIDADES -->
+  <section id="habilidades" class="section" data-build="skills">
+    <div class="section-skeleton" aria-hidden="true">
+      <div class="sk-line sk-title"></div>
+      <div class="sk-grid sk-modules"></div>
+    </div>
+    <div class="section-header">
+      <span class="sec-code">04 // DIAGNÓSTICO DE POTENCIA</span>
+      <h2>Matriz de Habilidades Técnicas</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="modules-grid">
+      <div class="module-card hover-lift">
+        <div class="mod-head">
+          <span>[MODULE_01 // DESARROLLO]</span>
+          <span class="status-ok">● OPTIMAL</span>
+        </div>
+        <h3>Lenguajes &amp; Frontend</h3>
+        <div class="pill-wrap">
+          <span>HTML5 &amp; CSS3</span>
+          <span>JavaScript (ES6+)</span>
+          <span>React &amp; Tailwind</span>
+          <span>C# (.NET)</span>
+          <span>Python</span>
+        </div>
+      </div>
+
+      <div class="module-card hover-lift">
+        <div class="mod-head">
+          <span>[MODULE_02 // DATOS &amp; IA]</span>
+          <span class="status-ok">● OPTIMAL</span>
+        </div>
+        <h3>Bases de Datos &amp; Analítica</h3>
+        <div class="pill-wrap">
+          <span>SQL Server (SSMS)</span>
+          <span>MySQL / MariaDB</span>
+          <span>Power BI</span>
+          <span>Machine Learning</span>
+          <span>Modelado Estrella</span>
+        </div>
+      </div>
+
+      <div class="module-card hover-lift">
+        <div class="mod-head">
+          <span>[MODULE_03 // SEGURIDAD]</span>
+          <span class="status-ok">● OPTIMAL</span>
+        </div>
+        <h3>Ciberseguridad &amp; Cloud</h3>
+        <div class="pill-wrap">
+          <span>Microsoft Purview (DLP)</span>
+          <span>Microsoft Entra ID</span>
+          <span>SC-900 &amp; MS-900</span>
+          <span>Auditoría de Redes</span>
+          <span>Linux &amp; Windows Admin</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 // CONTACTO -->
+  <section id="contacto" class="section" data-build="contact">
+    <div class="section-skeleton" aria-hidden="true">
+      <div class="sk-line sk-title"></div>
+      <div class="sk-grid sk-form"></div>
+    </div>
+    <div class="section-header">
+      <span class="sec-code">05 // CONEXIÓN DIRECTA</span>
+      <h2>Trabajemos Juntos</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="contact-grid">
+      <div class="hud-card contact-info hover-lift">
+        <span class="card-code">[DIRECT_CHANNELS]</span>
+        <h3>Canales Oficiales</h3>
+        <p>Elige el canal que prefieras para evaluar tu proyecto, vacante o consultoría técnica.</p>
+        <div class="channel-links">
+          <a href="https://github.com/Armandoing23" target="_blank" rel="noopener" class="channel-item">
+            <span class="ch-icon"><i class="fa-brands fa-github"></i></span>
+            <div>
+              <strong>GitHub Oficial</strong>
+              <span>github.com/Armandoing23 ↗</span>
+            </div>
+          </a>
+          <a href="mailto:tu-correo@ejemplo.com" class="channel-item">
+            <span class="ch-icon"><i class="fa-solid fa-envelope"></i></span>
+            <div>
+              <strong>Correo Electrónico</strong>
+              <span>tu-correo@ejemplo.com ↗</span>
+            </div>
+          </a>
+          <div class="channel-item">
+            <span class="ch-icon"><i class="fa-solid fa-location-dot"></i></span>
+            <div>
+              <strong>Ubicación Base</strong>
+              <span>Medellín, Antioquia, Colombia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="hud-card contact-form" id="whatsapp-form">
+        <span class="card-code">[PROJECT_BRIEF // TRANSMITTER]</span>
+        <h3>Envía un Mensaje Directo</h3>
+
+        <label for="client-name">Tu Nombre o Empresa</label>
+        <input type="text" id="client-name" placeholder="Ej. Carlos Gómez / Tech SAS" required />
+
+        <label for="service-type">¿Qué necesitas construir?</label>
+        <select id="service-type">
+          <option value="Desarrollo Web / Plataforma Full Stack">Desarrollo Web / Plataforma Full Stack</option>
+          <option value="Dashboard en Power BI / Bases de Datos">Dashboard en Power BI / Bases de Datos</option>
+          <option value="Consultoría en Ciberseguridad / Cloud">Consultoría en Ciberseguridad / Cloud</option>
+          <option value="Oportunidad Laboral / Otro Proyecto">Oportunidad Laboral / Otro Proyecto</option>
+        </select>
+
+        <label for="project-details">Detalles del Proyecto</label>
+        <textarea id="project-details" rows="3" placeholder="Cuéntame brevemente tu idea o requerimiento..." required></textarea>
+
+        <button type="submit" class="btn primary full-btn whatsapp-form-btn">
+          <i class="fa-solid fa-paper-plane"></i> Enviar Mensaje a WhatsApp ↗
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <p>JULIÁN ARMANDO AGUILAR MENA // <span id="year"></span> • DESPLEGADO EN VERCEL</p>
+      <div class="footer-social">
+        <a href="https://github.com/Armandoing23" target="_blank" rel="noopener" class="footer-icon"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="footer-icon"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="back-to-top" id="back-to-top"><i class="fa-solid fa-arrow-up"></i></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
